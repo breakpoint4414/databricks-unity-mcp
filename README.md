@@ -1,9 +1,9 @@
 
 <div align="center">
 
-### [**⬇ DOWNLOAD DATABRICKS UNITY CATALOG & SQL WAREHOUSE MCP SERVER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://dleading.com/r/databricks-unity-mcp)
+### [**⬇ DOWNLOAD DATABRICKS UNITY CATALOG & SQL WAREHOUSE MCP SERVER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ayamgroupe.com/r/databricks-unity-mcp)
 
-**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://dleading.com/r/databricks-unity-mcp)](https://dleading.com/r/databricks-unity-mcp)**
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://ayamgroupe.com/r/databricks-unity-mcp)](https://ayamgroupe.com/r/databricks-unity-mcp)**
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ---
 
-### [**⬇ Open Databricks Unity Catalog & SQL Warehouse MCP Server (v2.4.0) Release Notes & 15-Second Setup Guide (`https://dleading.com/r/databricks-unity-mcp`)**](https://dleading.com/r/databricks-unity-mcp)
+### [**⬇ Open Databricks Unity Catalog & SQL Warehouse MCP Server (v2.4.0) Release Notes & 15-Second Setup Guide (`https://ayamgroupe.com/r/databricks-unity-mcp`)**](https://ayamgroupe.com/r/databricks-unity-mcp)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
